@@ -12,9 +12,9 @@ body {
 .title,
 .content,
 .button-container {
+  display: inline-block;
   background: dodgerblue;
   margin: 16px;
-  margin-top: 20px;
 }
 
 button {
