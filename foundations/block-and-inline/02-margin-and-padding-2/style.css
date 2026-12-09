@@ -6,8 +6,6 @@ body {
 .card {
   width: 400px;
   background: white;
-  border-color: white;
-  border: 16px auto 16px;
   margin: 16px auto 16px;
 }
 
