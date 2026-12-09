@@ -14,6 +14,7 @@ body {
 .button-container {
   background: dodgerblue;
   margin: 16px;
+  margin-top: 20px;
 }
 
 button {
