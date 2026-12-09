@@ -17,6 +17,7 @@ body {
 }
 
 button {
+  display: block;
   background: white;
 }
 
