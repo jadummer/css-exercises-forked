@@ -21,6 +21,7 @@ button {
   background: white;
   margin: auto;
   padding: 8px;
+  width: 100px;
 }
 
 .card {
