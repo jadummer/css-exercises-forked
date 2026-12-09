@@ -24,7 +24,7 @@ button {
 }
 
 .card {
-  padding: 16px 8px;
+  padding: 8px;
 }
 
 .title {
@@ -33,7 +33,7 @@ button {
 }
 
 .content {
-  padding: 8px;
+  padding: 16px 8px;
 }
 
 .button-container {
